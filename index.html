@@ -4,55 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rashid Johnson</title>
-<meta name="claude:search" content="Personal website and portfolio of Rashid Johnson, a computer science student looking for a first IT support role. Shows a short introduction, current home lab and PowerShell projects, goals, future plans, experience and contact links. The opening drawing is a server and laptop where visitors can sign in as two test users and see who gets the shared drive. Pale blue, dark ink and hot pink.">
+<meta name="claude:search" content="Personal website and portfolio of Rashid Johnson, a computer science student looking for a first IT support role. A short, simple page with an introduction, two current projects, goals, future plans and contact links. Opens with a drawing of a server and laptop joined by a pink cable. Pale blue, dark ink and hot pink.">
 <meta name="description" content="Computer science student in Charlotte, NC, looking for a first IT support role.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e4f4f9);--soft:light-dark(#bfe0ea,#0d3444);--line:light-dark(#06222e,#7fb4c6);--pink:#ff2e7e;--link:light-dark(#b8004c,#ff8ab5)}
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e4f4f9);--deep:light-dark(#06222e,#031720)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:23px}
-p{margin:0;max-width:62ch}ul{margin:0;padding-left:1.1em}li{margin:.35em 0}
-a{color:var(--link);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
-.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
-nav{display:flex;flex-wrap:wrap;gap:0 22px;padding:10px max(5vw,16px)}
-nav a{color:inherit;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}nav a:hover{text-decoration:underline}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.1;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:24px}
+p{margin:16px 0 0;max-width:46ch}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid #ff2e7e;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:12px max(5vw,16px)}
+nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}nav a:hover{text-decoration:underline}
 nav a:first-child{font-weight:600;margin-right:auto}
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding:8px max(5vw,16px) clamp(36px,5vw,64px) 0}
-.hero p{margin-top:18px}
-figure{margin:0}svg{display:block;width:100%;height:auto}
-figcaption{padding-left:max(5vw,16px);margin-top:14px;font-size:15px}
-.who{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
-button,.btn{font:600 16px Inter,system-ui,sans-serif;min-height:44px;padding:9px 18px;border:2px solid var(--ink);border-radius:6px;background:none;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
-button[aria-pressed=true],.btn.main{background:var(--ink);color:var(--bg)}
-.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.dark{background:#06222e;color:#e4f4f9;--link:#ff8ab5}
-:root[data-theme=dark] .dark{background:#031720}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .dark{background:#031720}}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
-.two>div>h2{margin-bottom:18px}
-.dark h2{margin-bottom:32px}.dark h3{margin-bottom:12px}.dark p+ul,.dark ul+p{margin-top:14px}
-.steps{list-style:none;padding:0;margin-top:18px}.steps li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:12px;padding:10px 0;margin:0;border-top:1px solid #3a6476}
-.steps b{color:#9fd3e4;font-weight:600}.steps .on b{color:#ff8ab5}
-.soft{background:var(--soft)}
-dl{margin:0;display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px 18px}dt{font-weight:600}dd{margin:0}
-.job{margin-bottom:22px}.job p{font-size:16px}
-.mail{font:500 clamp(20px,3.4vw,34px)/1.2 "Space Grotesk",sans-serif;overflow-wrap:anywhere;display:inline-block;margin-top:16px}
-@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero{padding-left:0}.hero>div{padding-left:max(5vw,16px);order:-1}nav a:first-child{width:100%}}
-@media(max-width:460px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center;padding:16px max(5vw,16px) clamp(56px,8vw,104px) 0}
+svg{display:block;width:100%;height:auto}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{font-weight:600;font-size:16px;min-height:46px;padding:9px 22px;border:2px solid var(--ink);border-radius:6px;text-decoration:none;display:inline-flex;align-items:center}
+.main{background:var(--ink);color:var(--bg)}
+.band{padding:clamp(60px,8vw,112px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.dark{background:var(--deep);color:#e4f4f9}.dark a{color:#ff8ab5}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(44px,6vw,96px)}
+.dark .two{margin-top:44px}
+.mail{font:500 clamp(20px,3.2vw,32px)/1.2 "Space Grotesk",sans-serif;overflow-wrap:anywhere;display:inline-block;margin-top:18px}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero>div{padding-left:max(5vw,16px);order:-1}nav a:first-child{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><a href="#top">Rashid Johnson</a><a href="#projects">Projects</a><a href="#goals">Goals</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#top">Rashid Johnson</a><a href="#projects">Projects</a><a href="#goals">Goals</a><a href="#contact">Contact</a></nav>
 <main id="top">
 <section class="hero">
-<figure>
 <svg viewBox="0 0 640 430" role="img" aria-labelledby="pic">
 <title id="pic">A server named DC01 connected by cable to a laptop named CLIENT01</title>
 <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#1b5064"/><stop offset="1" stop-color="#0c3444"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fdff"/><stop offset="1" stop-color="#cfeaf3"/></linearGradient></defs>
@@ -62,59 +49,39 @@ dl{margin:0;display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px 18px}d
 <rect x="40" y="52" width="176" height="322" rx="8" fill="url(#g)"/><path d="M40 60a8 8 0 0 1 8-8H56V374H48a8 8 0 0 1-8-8Z" fill="#3f87a0"/>
 <g fill="#06222e"><rect x="70" y="76" width="130" height="42" rx="4"/><rect x="70" y="126" width="130" height="42" rx="4"/><rect x="70" y="176" width="130" height="42" rx="4"/></g>
 <g stroke="#3f87a0" stroke-width="3"><path d="M82 90h70M82 104h70M82 140h70M82 154h70M82 190h70M82 204h70"/></g>
-<g fill="#8df0e0"><circle cx="180" cy="97" r="5"/><circle cx="180" cy="147" r="5"/></g><circle id="led" cx="180" cy="197" r="6" fill="#ff2e7e"/>
+<g fill="#8df0e0"><circle cx="180" cy="97" r="5"/><circle cx="180" cy="147" r="5"/></g><circle cx="180" cy="197" r="6" fill="#ff2e7e"/>
 <text x="70" y="262" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="30" fill="#fff">DC01</text>
 <text x="70" y="288" font-family="Inter,sans-serif" font-size="16" fill="#cfeaf3">Windows Server</text>
-<path id="cable" d="M200 340C250 420 280 408 330 366" fill="none" stroke="#ff2e7e" stroke-width="7" stroke-linecap="round"/>
+<path d="M200 340C250 420 280 408 330 366" fill="none" stroke="#ff2e7e" stroke-width="7" stroke-linecap="round"/>
 <rect x="290" y="132" width="316" height="214" rx="12" fill="#06222e"/><rect x="303" y="145" width="290" height="188" rx="3" fill="url(#s)"/>
 <path d="M264 346H632L618 368a8 8 0 0 1-7 4H285a8 8 0 0 1-7-4Z" fill="#e9f7fb"/><path d="M264 346H632L627 354H269Z" fill="#a9c9d4"/>
-<g font-family="Inter,sans-serif" fill="#06222e"><text x="321" y="173" font-size="15">CLIENT01</text><text id="nm" x="321" y="203" font-size="22" font-weight="600">Mark Henry</text>
-<g id="yes"><rect x="321" y="222" width="254" height="88" rx="6" fill="#fff"/><path d="M337 250h52l8 14v22a4 4 0 0 1-4 4h-60a4 4 0 0 1-4-4v-22Z" fill="#2b7c95"/><path d="M329 264h68v22a4 4 0 0 1-4 4h-60a4 4 0 0 1-4-4Z" fill="#06222e"/><circle cx="384" cy="277" r="4" fill="#ff2e7e"/><text x="412" y="263" font-size="18" font-weight="600">SalesData (S:)</text><text x="412" y="286" font-size="15">Drive mapped</text></g>
-<g id="no" style="display:none"><rect x="321" y="222" width="254" height="88" rx="6" fill="#fff"/><circle cx="363" cy="266" r="24" fill="#ff2e7e"/><path d="M352 255l22 22M374 255l-22 22" stroke="#06222e" stroke-width="5" stroke-linecap="round"/><text x="404" y="263" font-size="18" font-weight="600">No S: drive</text><text x="404" y="286" font-size="15">Denied (Security)</text></g></g>
+<g font-family="Inter,sans-serif" fill="#06222e"><text x="321" y="173" font-size="15">CLIENT01</text><text x="321" y="203" font-size="22" font-weight="600">Connected</text>
+<g><rect x="321" y="222" width="254" height="88" rx="6" fill="#fff"/><path d="M337 250h52l8 14v22a4 4 0 0 1-4 4h-60a4 4 0 0 1-4-4v-22Z" fill="#2b7c95"/><path d="M329 264h68v22a4 4 0 0 1-4 4h-60a4 4 0 0 1-4-4Z" fill="#06222e"/><circle cx="384" cy="277" r="4" fill="#ff2e7e"/><text x="412" y="263" font-size="18" font-weight="600">SalesData (S:)</text><text x="412" y="286" font-size="15">Drive mapped</text></g>
+</g>
 </svg>
-<figcaption><div class="who" role="group" aria-label="Sign in to CLIENT01 as"><button id="mark" aria-pressed="true">Sign in as Mark</button><button id="john" aria-pressed="false">Sign in as John</button></div><p id="why" aria-live="polite">Try my home lab. Test user Mark is in the Sales group, so Group Policy maps the shared drive.</p></figcaption>
-</figure>
 <div>
-<h1>I’m Rashid Johnson, and I’m looking for my first IT support role</h1>
-<p>I’m a computer science student at UNC Pembroke, based in Charlotte, NC. I learn IT by building it: I run a small Windows network at home, break things, fix them and write down what happened.</p>
-<p>I’ve also spent three summers helping customers at a hotel and a grocery store. I’m open to relocating.</p>
-<div class="row"><a class="btn main" href="https://www.linkedin.com/in/rashid-johnson/">LinkedIn</a><a class="btn" href="https://github.com/RashidRJ">GitHub</a><a class="btn" href="#contact">Email me</a></div>
+<h1>Hi, I’m Rashid Johnson</h1>
+<p>I’m a computer science student in Charlotte, NC, looking for my first IT support role. I practice by running a small Windows network at home.</p>
+<div class="row"><a class="btn main" href="https://www.linkedin.com/in/rashid-johnson/">LinkedIn</a><a class="btn" href="https://github.com/RashidRJ">GitHub</a></div>
 </div>
 </section>
 
 <section class="band dark" id="projects"><div class="in">
-<h2>What I’m building now</h2>
+<h2>Current projects</h2>
 <div class="two">
 <article><h3>Home IT support lab</h3>
-<p>A Windows Server 2022 domain controller and a Windows 11 client, running in VirtualBox on my own computer.</p>
-<ul><li>Set up Active Directory, DNS and DHCP, then joined the client to the domain.</li><li>Shared a folder with group-based permissions and tested allowed and denied access.</li><li>Mapped a drive for the Sales team with Group Policy.</li><li>Fixed a client that couldn’t reach the DHCP server by matching the network name on both machines and renewing its address.</li></ul>
-<p><a href="https://github.com/RashidRJ/it-support-homelab">See the lab on GitHub</a></p></article>
+<p>A Windows Server and a Windows 11 computer where I practice Active Directory, networking and fixing common help desk problems.</p>
+<p><a href="https://github.com/RashidRJ/it-support-homelab">See the lab</a></p></article>
 <article><h3>AD user creation tool</h3>
-<p>A PowerShell script that creates Active Directory accounts from a CSV file, so adding new hires doesn’t mean clicking through each one.</p>
-<ul class="steps"><li><b>Working</b><span>Creates one user per run. Checks required fields, the OU and duplicate usernames, and never stores a password.</span></li><li class="on"><b>Next</b><span>Create every user in the file and add them to their groups</span></li><li class="on"><b>After that</b><span>Logging, error handling and password resets</span></li></ul>
-<p><a href="https://github.com/RashidRJ/AD-user-automation">See the script on GitHub</a></p></article>
+<p>A PowerShell script that creates user accounts from a CSV file. It adds one user at a time today, and I’m working on whole lists.</p>
+<p><a href="https://github.com/RashidRJ/AD-user-automation">See the script</a></p></article>
 </div></div></section>
 
 <section class="band" id="goals"><div class="in two">
-<div><h2>My goals</h2><ul><li>Start in a help desk, service desk or desktop support job.</li><li>Pass the CompTIA A+, which I’m studying for now.</li><li>Keep adding to my home lab and documenting it.</li></ul></div>
-<div><h2>My future plans</h2><ul><li>Move into systems administration after spending some time in my first IT role.</li><li>Finish my Bachelor of Science in Computer Science, expected May 2028.</li><li>Turn my user creation script into a complete tool.</li></ul></div>
-</div></section>
-
-<section class="band soft" id="background"><div class="in two">
-<div><h2>Experience</h2>
-<div class="job"><h3>Hotel Operations Associate</h3><p>Delaware North, Gardiner, MT. Summers 2025 and 2026.</p><p>Worked across the front desk, laundry and housekeeping, and helped resolve guest requests and concerns.</p></div>
-<div class="job"><h3>Front Service Associate</h3><p>Food Lion, Charlotte, NC. Summer 2024.</p><p>Answered customer questions and supported cashiers during peak hours.</p></div></div>
-<div><h2>Skills</h2><dl><dt>Systems</dt><dd>Windows 11, Windows Server 2022, Active Directory, basic PowerShell</dd><dt>Networking</dt><dd>DNS, DHCP, network troubleshooting</dd><dt>Languages</dt><dd>Java, C, Python, SQL</dd><dt>Tools and web</dt><dd>VirtualBox, Git, NodeJS, Bootstrap, HTML, CSS</dd><dt>Coursework</dt><dd>Database Management Systems and Security, Network Architecture and Protocols, Data Structures and Algorithms</dd></dl></div>
+<div><h2>Goals</h2><p>Pass the CompTIA A+ and start in a help desk or desktop support job.</p></div>
+<div><h2>Future plans</h2><p>Finish my computer science degree at UNC Pembroke in 2028, and move into systems administration after some time in my first IT role.</p></div>
 </div></section>
 </main>
-<footer class="band dark" id="contact"><div class="in"><h2 style="margin:0">Hiring for IT support? I’d like to hear from you.</h2>
-<a class="mail" href="mailto:rashidrj.johnson@gmail.com">rashidrj.johnson@gmail.com</a>
-<p style="margin-top:22px"><a href="https://www.linkedin.com/in/rashid-johnson/">LinkedIn</a> &nbsp; <a href="https://github.com/RashidRJ">GitHub</a></p></div></footer>
-<script>
-{const $=i=>document.getElementById(i);
-const show=m=>{$('nm').textContent=m?'Mark Henry':'John Smith';$('yes').style.display=m?'':'none';$('no').style.display=m?'none':'';
-$('mark').setAttribute('aria-pressed',m);$('john').setAttribute('aria-pressed',!m);
-$('why').textContent=m?'Try my home lab. Test user Mark is in the Sales group, so Group Policy maps the shared drive.':'Test user John isn’t in the Sales group, so the policy is filtered out and no drive appears.'};
-$('mark').onclick=()=>show(true);$('john').onclick=()=>show(false);}
-</script>
+<footer class="band dark" id="contact"><div class="in"><h2>Get in touch</h2>
+<a class="mail" href="mailto:rashidrj.johnson@gmail.com">rashidrj.johnson@gmail.com</a></div></footer>
 </body></html>
